@@ -7,7 +7,6 @@ import { logError } from '../utils/logger'
 import { proxyCreatorRoute } from '../utils/proxyCreator'
 import { redis } from '../utils/redis'
 import { chatBotTranscoderAPIIntegration } from './chatBotTranscoderAPIIntegration'
-import { downloadTest } from './downloadTest'
 import { ntpcAuth } from './ntpcAuth'
 import { oilAuth } from './oilAuth'
 import { parichayAuth } from './parichayAuth'
@@ -109,8 +108,6 @@ publicApiV8.use('/halloffame/read', proxyCreatorRoute(express.Router(), CONSTANT
 publicApiV8.use('/walloffame/read', proxyCreatorRoute(express.Router(), CONSTANTS.KONG_API_BASE + '/walloffame/read'))
 
 publicApiV8.use('/playlist', youtubePlaylist)
-
-publicApiV8.use('/downloadTest', downloadTest)
 
 publicApiV8.use('/public/assessment/v1/question/list', proxyCreatorRoute(express.Router(), API_END_POINTS.publicAssessmentV1QuestionList))
 
