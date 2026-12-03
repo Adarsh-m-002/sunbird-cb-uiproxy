@@ -834,6 +834,11 @@ proxiesV8.use('/survey/*',
   proxyCreatorSunbird(express.Router(), `${CONSTANTS.KONG_API_BASE}`)
 )
 
+// RTS live interaction APIs (cb-ext-rts-service) through Kong /rts
+proxiesV8.use('/rts/*',
+  proxyCreatorSunbird(express.Router(), `${CONSTANTS.KONG_API_BASE}`)
+)
+
 proxiesV8.use('/masterData/*',
   proxyCreatorSunbird(express.Router(), `${CONSTANTS.KONG_API_BASE}`)
 )
