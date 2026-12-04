@@ -6875,6 +6875,14 @@ export const API_LIST = {
                 ROLE.CONTENT_CREATOR,
             ],
         },
+        // RTS #6 Search interactions (library) (POST)
+        '/proxies/v8/rts/v1/question-group/search': {
+            checksNeeded: [CHECK.ROLE],
+            // tslint:disable-next-line: object-literal-sort-keys
+            ROLE_CHECK: [
+                ROLE.CONTENT_CREATOR,
+            ],
+        },
         // RTS #2 Read (GET), #3 Update (PUT), #4 Delete (DELETE) interaction
         '/proxies/v8/rts/v1/program/:programId/question-group/:groupId': {
             checksNeeded: [CHECK.ROLE],
@@ -9714,6 +9722,7 @@ export const API_LIST = {
             '/proxies/v8/workflow/blendedprogram/remove/approved/user',
             '/proxies/v8/forms/v2/bulkGetApplicationsById',
             '/proxies/v8/rts/v1/question-group',
+            '/proxies/v8/rts/v1/question-group/search',
             '/proxies/v8/rts/v1/program/:programId/question-group/:groupId',
             '/proxies/v8/survey/v2/createForm',
             '/proxies/v8/survey/v2/updateForm',
