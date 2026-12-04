@@ -4042,6 +4042,8 @@ export const API_LIST = {
                 ROLE.PUBLIC,
                 ROLE.SPV_ADMIN,
                 ROLE.SPV_PUBLISHER,
+                ROLE.MDO_LEADER,
+                ROLE.MDO_ADMIN
             ],
         },
         '/proxies/v8/framework/v1/copy/:id': {
