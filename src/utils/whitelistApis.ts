@@ -6909,6 +6909,16 @@ export const API_LIST = {
                 ROLE.BP_PROGRAM_TRAINER,
             ],
         },
+        // RTS #14 Launch / Join a live interaction (POST); learners join too, RTS checks who may launch or join
+        '/proxies/v8/rts/v1/batch/session/groups/validate': {
+            checksNeeded: [CHECK.ROLE],
+            // tslint:disable-next-line: object-literal-sort-keys
+            ROLE_CHECK: [
+                ROLE.PROGRAM_COORDINATOR,
+                ROLE.BP_PROGRAM_TRAINER,
+                ROLE.PUBLIC,
+            ],
+        },
         '/proxies/v8/survey/v2/createForm': {
             checksNeeded: [CHECK.ROLE],
             // tslint:disable-next-line: object-literal-sort-keys
@@ -9743,6 +9753,7 @@ export const API_LIST = {
             '/proxies/v8/rts/v1/question-group/search',
             '/proxies/v8/rts/v1/question-group/copy',
             '/proxies/v8/rts/v1/program/:programId/question-group/:groupId',
+            '/proxies/v8/rts/v1/batch/session/groups/validate',
             '/proxies/v8/survey/v2/createForm',
             '/proxies/v8/survey/v2/updateForm',
             '/proxies/v8/survey/v2/getFormById',
